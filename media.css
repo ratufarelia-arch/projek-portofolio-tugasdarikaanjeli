@@ -1,0 +1,51 @@
+body{
+    height: 100vh;
+    padding: 70px;
+    display: flex;
+    align-items: center;
+    background: url(✩.jpeg);
+    flex-direction: column;
+    justify-content: center;
+    background-position: center center;
+    background-size: cover;
+}
+
+.profile-img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+    position: relative;
+}
+.image {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    padding: 3px;
+    
+   
+}
+.profile-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.profile-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.video{
+    width: 150px;
+    height: 150px;
+    margin: 30px 10px 30px 10px;
+    position: relative;
+    border-radius: 500%;
+    align-items: center;
+    max-width: 370px;
+}
+.video-conten{
+    width: 100%;
+}
